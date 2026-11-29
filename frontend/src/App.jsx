@@ -19,7 +19,7 @@ import "./App.css";
 
 const STUDENTS_API =
   import.meta.env.VITE_API_URL ||
-  "http://localhost:5000/api/students";
+  "https://crud-mongo-db-six.vercel.app/api/students";
 
 const getToken = () =>
   localStorage.getItem("auth_token") ||
